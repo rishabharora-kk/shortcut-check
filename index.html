@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See how a background change affects two classifiers on the same synthetic image pairs.">
+  <title>Shortcut Check</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="brand"><span class="brand-mark" aria-hidden="true"></span>Shortcut Check</span>
+      <a class="notes-link" href="https://github.com/rishabharora-kk/shortcut-check/blob/main/docs/RESEARCH.md">Research notes <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">Same object.<br>Different background.</h1>
+        <p>See whether a background swap changes what the model predicts.</p>
+      </div>
+      <dl class="dataset" id="dataset" hidden>
+        <div><dt>Synthetic training images</dt><dd id="training-count"></dd></div>
+        <div><dt>Held-out image pairs</dt><dd id="test-count"></dd></div>
+      </dl>
+    </section>
+
+    <p class="load-status" id="load-status" role="status">Loading experiment…</p>
+
+    <div id="experiment" hidden>
+      <section class="comparison" aria-labelledby="comparison-title">
+        <div class="comparison-heading">
+          <div>
+            <h2 id="comparison-title">Compare predictions</h2>
+            <p id="model-description"></p>
+          </div>
+          <fieldset class="model">
+            <legend class="sr-only">Model</legend>
+            <label><input type="radio" name="model" value="baseline" checked><span>Shortcut baseline</span></label>
+            <label><input type="radio" name="model" value="balanced"><span>Balanced model</span></label>
+          </fieldset>
+        </div>
+
+        <div class="case-bar">
+          <div class="case-control">
+            <label for="case-select">Held-out case</label>
+            <select id="case-select"></select>
+          </div>
+          <div class="case-result" aria-live="polite">
+            <span class="expected">Expected <strong id="expected-label"></strong></span>
+            <strong class="flip" id="flip-status"></strong>
+          </div>
+        </div>
+
+        <div class="image-grid">
+          <article class="image-card" id="original-card" aria-labelledby="original-title">
+            <div class="card-heading">
+              <h3 id="original-title">Original</h3>
+              <span class="background-label"></span>
+            </div>
+            <div class="image-panel"><img alt=""></div>
+            <div class="prediction">
+              <div><span class="prediction-caption">Predicted label</span><strong class="predicted-label"></strong></div>
+              <div class="score"><strong class="predicted-score"></strong><span class="prediction-caption">Model score (0–1)</span></div>
+            </div>
+            <span class="accuracy"></span>
+          </article>
+
+          <article class="image-card" id="swapped-card" aria-labelledby="swapped-title">
+            <div class="card-heading">
+              <h3 id="swapped-title">Background swapped</h3>
+              <span class="background-label"></span>
+            </div>
+            <div class="image-panel"><img alt=""></div>
+            <div class="prediction">
+              <div><span class="prediction-caption">Predicted label</span><strong class="predicted-label"></strong></div>
+              <div class="score"><strong class="predicted-score"></strong><span class="prediction-caption">Model score (0–1)</span></div>
+            </div>
+            <span class="accuracy"></span>
+          </article>
+        </div>
+      </section>
+
+      <section class="summary" aria-labelledby="summary-title">
+        <div class="summary-heading">
+          <div>
+            <h2 id="summary-title">Held-out results</h2>
+            <p>Flip rate is the share of pairs whose predicted label changes.</p>
+          </div>
+          <button id="export-button" type="button" aria-describedby="export-help">Export issues CSV <span aria-hidden="true">↓</span></button>
+        </div>
+
+        <div class="results-table" tabindex="0" role="region" aria-label="Model comparison table">
+          <table>
+            <thead><tr><th scope="col">Model</th><th scope="col">Original accuracy</th><th scope="col">Swapped accuracy</th><th scope="col">Flip rate</th></tr></thead>
+            <tbody id="metric-rows"></tbody>
+          </table>
+        </div>
+        <p class="export-help" id="export-help">Includes cases where the selected model flips or either prediction is incorrect.</p>
+        <p class="export-status" id="export-status" role="status"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
