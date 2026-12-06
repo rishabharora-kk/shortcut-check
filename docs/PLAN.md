@@ -40,11 +40,14 @@ The CLI tests covered exact threshold boundaries, stable errors, and duplicate
 IDs. The GitHub workflow reruns the reproducibility and CLI checks on every
 push and pull request.
 
+Seeds 1, 7, 19, 42 and 314 cleared the synthetic gates. The live Pages demo
+passed the same browser checks as the local server. The paired audit also
+accepted outputs from a separate ResNet-50 run on 90 ImageNet-9 pairs.
+[Independent benchmark, outputs, and reproduction](BENCHMARK.md)
+
 ## Next experiment
 
-Create a small physical capture set with two classes, held-out physical objects,
-and one surface absent from training. Freeze the capture and thresholds before
-training. Report the number of objects per class and per surface, original and
-swapped accuracy, flip rate, and correct-to-wrong counts. Check whether reviewers
-can explain the failure and reproduce it from an exported case. Keep this a
-separate result from the synthetic benchmark.
+The primary goal is a reproducible empirical paper. The next unit checks
+whether existing studies settle the model-selection question and whether
+CORe50 can supply held-out objects and physical capture sessions. The research
+review runs twice weekly. [Paper question, evidence gates, and schedule](PAPER.md)

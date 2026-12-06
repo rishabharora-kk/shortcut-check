@@ -37,8 +37,9 @@ shape cues. The baseline sees the dominant color for 90 of 96 training images
 in each class. The balanced model sees 48 of 96 on each background in each class.
 The displayed score maps the classifier margin onto a 0–1 scale. It is uncalibrated.
 
-These results cover two controlled synthetic backgrounds. Generalization to real
-photos or to new background families needs separate evaluation.
+These results cover two controlled synthetic backgrounds. A separate 90-pair
+pilot applied the same audit to ResNet-50 on photographic ImageNet-9 composites.
+[External benchmark and predictions](docs/BENCHMARK.md)
 
 ## Audit your own predictions
 
@@ -74,4 +75,4 @@ node --check app.js
 Run `python experiment.py` to regenerate the browser data. Use `--seed` with
 `--output` to explore a fresh run without replacing the default data.
 
-[Research and prior art](docs/RESEARCH.md) · [Outcomes, checks, and next experiment](docs/PLAN.md)
+[Research and prior art](docs/RESEARCH.md) · [Outcomes and checks](docs/PLAN.md) · [Paper direction](docs/PAPER.md)
