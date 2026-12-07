@@ -75,4 +75,4 @@ node --check app.js
 Run `python experiment.py` to regenerate the browser data. Use `--seed` with
 `--output` to explore a fresh run without replacing the default data.
 
-[Research and prior art](docs/RESEARCH.md) · [Outcomes and checks](docs/PLAN.md) · [Paper direction](docs/PAPER.md)
+[Research and prior art](docs/RESEARCH.md) · [Outcomes and checks](docs/PLAN.md) · [Paper direction](docs/PAPER.md) · [Research workflow](AGENTS.md)

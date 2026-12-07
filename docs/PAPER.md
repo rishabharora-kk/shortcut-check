@@ -45,6 +45,9 @@ objects across all 11 sessions, with 164,866 RGB frames and 164,606 depth
 frames. Match actual RGB and depth filename IDs before sampling. The official
 RGB archive advertises byte ranges and is 5.89 GB, so a small pilot can start
 with a few ZIP members. The primary host publishes the archive over HTTP.
+Range reads decoded one 128×128 session-1 RGB frame and one depth frame. These
+were access checks. The frozen feasibility unit checks six matched frame IDs
+in different sessions. [Frozen readiness method](../research/units/0002-core50-readiness/method.md)
 [Official CORe50 data and manifest](https://vlomonaco.github.io/core50/#download)
 
 Advance toward a paper only if the pilot identifies a specific, defensible

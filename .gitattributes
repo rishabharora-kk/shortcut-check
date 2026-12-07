@@ -1,2 +1,3 @@
 data/experiment.json text eol=lf
 data/imagenet9-pilot.csv text eol=lf
+research/units/*/method.md text eol=lf

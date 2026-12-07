@@ -1,0 +1,10 @@
+{
+  "stage": "confirmatory",
+  "question": "Can the official CORe50 archives provide matched RGB and depth frames with usable depth-derived foreground masks for a paired benchmark?",
+  "checks": {
+    "matched_rgb_depth_pairs": {"op": "==", "value": 6},
+    "represented_sessions": {"op": "==", "value": 3},
+    "dimension_mismatches": {"op": "==", "value": 0},
+    "usable_foreground_masks": {"op": ">=", "value": 5}
+  }
+}

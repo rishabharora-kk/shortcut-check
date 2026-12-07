@@ -1,0 +1,10 @@
+{
+  "stage": "exploratory",
+  "question": "Does the existing audit reproduce and flag an observed background-sensitivity example on a separate model and dataset?",
+  "checks": {
+    "test_pairs": {"op": "==", "value": 90},
+    "represented_classes": {"op": "==", "value": 9},
+    "exact_rerun": {"op": "==", "value": 1},
+    "threshold_gate_exit": {"op": "==", "value": 1}
+  }
+}
