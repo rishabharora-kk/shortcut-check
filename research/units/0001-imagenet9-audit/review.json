@@ -1,0 +1,23 @@
+{
+  "protocol_commit": "865d1f568087df10a0190e56a2168598015a1bc5",
+  "builder": "codex-lead",
+  "reviewer": "codex-community-reviewer",
+  "decision": "advance",
+  "notes": "On 10 December 2026 the independent reviewer used PowerShell Import-Csv to recompute the counts and confirmed 90 unique foreground IDs and ten pairs per class. The stored predictions and separate inference rerun matched byte for byte. The documented CLI thresholds returned exit 1. Prediction flips use the mapped ImageNet-9 labels and the outside-in9 bucket. The decision advances the audit fixture and method. Mitigation transfer and paper novelty remain open.",
+  "metrics": {
+    "test_pairs": 90,
+    "represented_classes": 9,
+    "exact_rerun": 1,
+    "threshold_gate_exit": 1,
+    "same_class_replacement_correct": 82,
+    "random_replacement_correct": 69,
+    "prediction_flips": 16,
+    "correct_to_wrong": 14,
+    "wrong_to_correct": 1,
+    "any_wrong_prediction": 22,
+    "both_predictions_wrong": 7
+  },
+  "evidence": {
+    "data/imagenet9-pilot.csv": "59290316ec8a45723b19d7c31f4fc6a74f69f36cf853e2b9d2a9d3ac9775aacc"
+  }
+}
