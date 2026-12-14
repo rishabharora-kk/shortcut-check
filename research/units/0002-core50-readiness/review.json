@@ -1,0 +1,16 @@
+{
+  "protocol_commit": "865d1f568087df10a0190e56a2168598015a1bc5",
+  "builder": "codex-experiment-builder",
+  "reviewer": "codex-community-reviewer",
+  "decision": "advance",
+  "notes": "On 14 December 2026 the reviewer independently range-read the official archives and recomputed the masks using sorted grayscale values and linear interpolation. Both archive lengths, all twelve member paths, frame IDs, dimensions, thresholds, pixel counts, area fractions, center flags and the four gate counts matched. The raw PNG, mask and ZIP-index hashes came from the builder. The lead inspected the six images overlaid as side-by-side RGB and masks. Several masks retained hand or arm pixels, and s10/o21 retained scattered outdoor background. Advance data access and coarse mask feasibility. Validate object isolation before freezing a background-swap experiment.",
+  "metrics": {
+    "matched_rgb_depth_pairs": 6,
+    "represented_sessions": 3,
+    "dimension_mismatches": 0,
+    "usable_foreground_masks": 6
+  },
+  "evidence": {
+    "research/units/0002-core50-readiness/result.json": "11c3b2d15c3a9a95ac80d9e6e1d792712091194f6f1f2285b5c195a3e4adde21"
+  }
+}
