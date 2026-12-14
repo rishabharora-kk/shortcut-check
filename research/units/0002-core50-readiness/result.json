@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "protocol_commit": "865d1f568087df10a0190e56a2168598015a1bc5",
+  "official_download_page": "https://vlomonaco.github.io/core50/#download",
+  "commands": {
+    "install": "python -m pip install -r requirements.txt \"fsspec[http]==2026.7.0\" \"aiohttp==3.14.3\"",
+    "self_check": "python research/units/0002-core50-readiness/run.py --self-check",
+    "measure": "python research/units/0002-core50-readiness/run.py",
+    "replay": "python research/units/0002-core50-readiness/run.py --check",
+    "contact_sheet": "python research/units/0002-core50-readiness/run.py --check --contact-sheet <scratch.png>"
+  },
+  "conventions": {
+    "access": "HTTP range reads with 1048576-byte readahead, without extracting members to disk",
+    "zip_index_sha256": "SHA256 of one compact JSON line per ZIP entry, in archive order: filename, CRC32, compressed size, uncompressed size, header offset",
+    "selection": "Numerically lowest intersecting filename frame ID for each frozen session and object",
+    "depth": "Grayscale intensity, valid when alpha > 0; larger intensities are nearer",
+    "mask": "Valid grayscale pixels at or above the NumPy linear 80th percentile",
+    "mask_sha256": "SHA256 of row-major uint8 mask with values 0 and 1",
+    "pass": "Area fraction of the full 128x128 frame in [0.05, 0.80] and any mask pixel in [48:80,48:80]"
+  },
+  "archives": {
+    "rgb": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128.zip",
+      "length_bytes": 5892103007,
+      "zip_entries": 165428,
+      "zip_index_sha256": "2caa0a4701ec920ec6576902e57d28284939f40f0e4bb411bc4d823ab8b3c7fb"
+    },
+    "depth": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128_depth.zip",
+      "length_bytes": 905569808,
+      "zip_entries": 165168,
+      "zip_index_sha256": "0ff3c7381a24b2eb84fd51c86dfb9cd8bc35e885b34e8be224f6b19cd5cb4d00"
+    }
+  },
+  "pairs": [
+    {
+      "key": "s3/o21",
+      "session": 3,
+      "object": 21,
+      "label": "can",
+      "frame_id": 0,
+      "rgb": {
+        "member": "core50_128x128/s3/o21/C_03_21_000.png",
+        "filename_frame_id": "000",
+        "bytes": 25467,
+        "sha256": "a55dd717a7a403729b106c784628349ab7dbfcc032ab7b143ba8b90acb832a28",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s3/o21/D_03_21_000.png",
+        "filename_frame_id": "000",
+        "bytes": 3687,
+        "sha256": "08365f8e5210401fd143a0a75acc0ffa1462bd1598903a8838dd42b2bf6a6763",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA"
+      },
+      "dimensions_match": true,
+      "mask": {
+        "valid_pixels": 15605,
+        "threshold": 224.0,
+        "mask_pixels": 3369,
+        "area_fraction": 0.20562744140625,
+        "center_intersection": true,
+        "usable": true,
+        "mask_sha256": "36171d0cc0b57d72230c6d2ed9227ef4ca75cdd6906f9292ab6ada8499c9adf4"
+      }
+    },
+    {
+      "key": "s3/o41",
+      "session": 3,
+      "object": 41,
+      "label": "cup",
+      "frame_id": 0,
+      "rgb": {
+        "member": "core50_128x128/s3/o41/C_03_41_000.png",
+        "filename_frame_id": "000",
+        "bytes": 30684,
+        "sha256": "5fdf96236db70a395e3eea369597e80ff6c111328c556ab519a11439f13243bd",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s3/o41/D_03_41_000.png",
+        "filename_frame_id": "000",
+        "bytes": 3650,
+        "sha256": "b6b1965a658ceed7237e22e993897cad796fbef5ec5d97f9ffb5a83ae392066d",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA"
+      },
+      "dimensions_match": true,
+      "mask": {
+        "valid_pixels": 15735,
+        "threshold": 225.0,
+        "mask_pixels": 4639,
+        "area_fraction": 0.28314208984375,
+        "center_intersection": true,
+        "usable": true,
+        "mask_sha256": "60e109cfd87b234120b34a511c922076c4f7b8cdaafcad727d5082840be48e7f"
+      }
+    },
+    {
+      "key": "s7/o21",
+      "session": 7,
+      "object": 21,
+      "label": "can",
+      "frame_id": 0,
+      "rgb": {
+        "member": "core50_128x128/s7/o21/C_07_21_000.png",
+        "filename_frame_id": "000",
+        "bytes": 23450,
+        "sha256": "71289cf5c58d422bf3a36aca7b24ff99886f094762275e2356ebe51661429f95",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s7/o21/D_07_21_000.png",
+        "filename_frame_id": "000",
+        "bytes": 4966,
+        "sha256": "97b861390f4cf04c3838e9adc87e5987abbfacea01f2413e790d2b959c76e76c",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA"
+      },
+      "dimensions_match": true,
+      "mask": {
+        "valid_pixels": 15529,
+        "threshold": 225.0,
+        "mask_pixels": 3141,
+        "area_fraction": 0.19171142578125,
+        "center_intersection": true,
+        "usable": true,
+        "mask_sha256": "d99e0b5a87229cb0ea8da9f8d911aa8882a7129d38c6f4acb4c18b06d3372a5d"
+      }
+    },
+    {
+      "key": "s7/o41",
+      "session": 7,
+      "object": 41,
+      "label": "cup",
+      "frame_id": 0,
+      "rgb": {
+        "member": "core50_128x128/s7/o41/C_07_41_000.png",
+        "filename_frame_id": "000",
+        "bytes": 33971,
+        "sha256": "816c15ac5d3e8e66eb13616c7f087a7d11f558ecc0028ccb0bda1e858a015dac",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s7/o41/D_07_41_000.png",
+        "filename_frame_id": "000",
+        "bytes": 4855,
+        "sha256": "657f35ddae275782e1b39f243ac5cf7e219e20cce64907b9e9f7cb29290a611c",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA"
+      },
+      "dimensions_match": true,
+      "mask": {
+        "valid_pixels": 15747,
+        "threshold": 224.0,
+        "mask_pixels": 4450,
+        "area_fraction": 0.2716064453125,
+        "center_intersection": true,
+        "usable": true,
+        "mask_sha256": "54cdd1a9a8325f62b6beabfc8ce4adea55b2af953011dc63a14fbdbe87534b4d"
+      }
+    },
+    {
+      "key": "s10/o21",
+      "session": 10,
+      "object": 21,
+      "label": "can",
+      "frame_id": 0,
+      "rgb": {
+        "member": "core50_128x128/s10/o21/C_10_21_000.png",
+        "filename_frame_id": "000",
+        "bytes": 40748,
+        "sha256": "2571b714b31839267733a14140fd0f0f689c341bf9704311eb79eeb9f5fd856c",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s10/o21/D_10_21_000.png",
+        "filename_frame_id": "000",
+        "bytes": 10189,
+        "sha256": "9d02118e9e0d78e9400bae27dfdf8390a3185cdc45692f8c63b62ffe8b548f45",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA"
+      },
+      "dimensions_match": true,
+      "mask": {
+        "valid_pixels": 9103,
+        "threshold": 223.0,
+        "mask_pixels": 2043,
+        "area_fraction": 0.12469482421875,
+        "center_intersection": true,
+        "usable": true,
+        "mask_sha256": "e4f2f731ccf192e8da8028110de170f1dbf147f60ad537c61a7ed9c26ed71204"
+      }
+    },
+    {
+      "key": "s10/o41",
+      "session": 10,
+      "object": 41,
+      "label": "cup",
+      "frame_id": 0,
+      "rgb": {
+        "member": "core50_128x128/s10/o41/C_10_41_000.png",
+        "filename_frame_id": "000",
+        "bytes": 42460,
+        "sha256": "728cff4e9a01c65894feeb1ed5d46148eddf2f4f51e49d9088aba0f075df1441",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s10/o41/D_10_41_000.png",
+        "filename_frame_id": "000",
+        "bytes": 5240,
+        "sha256": "e57a1aefd424933dd0929f584d9836367ee80591451898f689b9e2ad4a972b55",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA"
+      },
+      "dimensions_match": true,
+      "mask": {
+        "valid_pixels": 8694,
+        "threshold": 229.0,
+        "mask_pixels": 4542,
+        "area_fraction": 0.2772216796875,
+        "center_intersection": true,
+        "usable": true,
+        "mask_sha256": "46392771d7869656ab14ce428175c24a843cff6a5042bcec6fbfa9c8ca789260"
+      }
+    }
+  ],
+  "status": "measured",
+  "summary": {
+    "matched_rgb_depth_pairs": 6,
+    "represented_sessions": 3,
+    "dimension_mismatches": 0,
+    "usable_foreground_masks": 6
+  }
+}
