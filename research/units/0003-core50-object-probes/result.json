@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "protocol_commit": "5c4eda7914da10c0560075d9cd4661b1e5ffcf36",
+  "status": "measured",
+  "probes_commit": "4d656c588bc91320764ec18dc34129ba01f25e90",
+  "probe_manifest_sha256": "b0f8491091a928b52845aa0f7bae9f25f76fa274cbb056fcd74bfda0c20ca888",
+  "commands": {
+    "prepare": "python research/units/0003-core50-object-probes/run.py --prepare <scratch>",
+    "score": "python research/units/0003-core50-object-probes/run.py --score <scratch>",
+    "self_check": "python research/units/0003-core50-object-probes/run.py --self-check"
+  },
+  "archives": {
+    "rgb": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128.zip",
+      "length_bytes": 5892103007,
+      "zip_entries": 165428,
+      "zip_index_sha256": "2caa0a4701ec920ec6576902e57d28284939f40f0e4bb411bc4d823ab8b3c7fb"
+    },
+    "depth": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128_depth.zip",
+      "length_bytes": 905569808,
+      "zip_entries": 165168,
+      "zip_index_sha256": "0ff3c7381a24b2eb84fd51c86dfb9cd8bc35e885b34e8be224f6b19cd5cb4d00"
+    }
+  },
+  "conventions": {
+    "matched_frames": "Matched RGB/depth members with 128x128 dimensions and at least one alpha-valid depth pixel",
+    "depth_mask": "Unit 0002, grayscale at or above the linear 80th percentile among pixels with alpha > 0",
+    "coordinates": "Zero-based (x, y), sampled as mask[y, x]"
+  },
+  "cases": {
+    "A": {
+      "session": 3,
+      "object": 41,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s3/o41/C_03_41_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 31539,
+        "sha256": "ca72207c077887dcb951e11caae9717a296afa9855fe399799b92270b251b6b2"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s3/o41/D_03_41_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 3492,
+        "sha256": "ba15a606023be5df2ce748f7961020db320d550abcc106334a458a0c07ffca5d"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 227.0,
+      "valid_depth_pixels": 15292,
+      "mask_sha256": "017381343e06ef5751cec7f26647f56d602c4d9a5e72d92d77560d63a1124de2",
+      "notes": "",
+      "points": {
+        "object": [
+          {
+            "x": 79,
+            "y": 49,
+            "kept": true
+          },
+          {
+            "x": 83,
+            "y": 70,
+            "kept": true
+          },
+          {
+            "x": 66,
+            "y": 84,
+            "kept": true
+          }
+        ],
+        "hand": [
+          {
+            "x": 20,
+            "y": 84,
+            "kept": true
+          },
+          {
+            "x": 29,
+            "y": 111,
+            "kept": true
+          },
+          {
+            "x": 78,
+            "y": 110,
+            "kept": true
+          }
+        ],
+        "background": [
+          {
+            "x": 21,
+            "y": 22,
+            "kept": false
+          },
+          {
+            "x": 108,
+            "y": 26,
+            "kept": false
+          },
+          {
+            "x": 115,
+            "y": 97,
+            "kept": false
+          }
+        ]
+      },
+      "retention": {
+        "object": {
+          "annotated": 3,
+          "retained": 3,
+          "rejected": 0
+        },
+        "hand": {
+          "annotated": 3,
+          "retained": 3,
+          "rejected": 0
+        },
+        "background": {
+          "annotated": 3,
+          "retained": 0,
+          "rejected": 3
+        }
+      },
+      "frame_pass": false
+    },
+    "B": {
+      "session": 7,
+      "object": 41,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s7/o41/C_07_41_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 38856,
+        "sha256": "42833c7603e2ab38ecc7fc73fe1e5e218b93bb9d858a90ac0ee9899c628024b0"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s7/o41/D_07_41_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 5469,
+        "sha256": "240e8772b21a9aa7dcc9f5237f4780aa08415fa11840e1981d594a993c8df172"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 227.0,
+      "valid_depth_pixels": 15224,
+      "mask_sha256": "4b11431cf641412f8c0afb67d397ea00cb2a5b2a20f83a60cdb5453d2dfe7457",
+      "notes": "",
+      "points": {
+        "object": [
+          {
+            "x": 62,
+            "y": 45,
+            "kept": false
+          },
+          {
+            "x": 87,
+            "y": 63,
+            "kept": true
+          },
+          {
+            "x": 76,
+            "y": 85,
+            "kept": true
+          }
+        ],
+        "hand": [
+          {
+            "x": 16,
+            "y": 58,
+            "kept": false
+          },
+          {
+            "x": 28,
+            "y": 75,
+            "kept": false
+          },
+          {
+            "x": 53,
+            "y": 100,
+            "kept": true
+          }
+        ],
+        "background": [
+          {
+            "x": 11,
+            "y": 25,
+            "kept": false
+          },
+          {
+            "x": 118,
+            "y": 43,
+            "kept": false
+          },
+          {
+            "x": 114,
+            "y": 106,
+            "kept": false
+          }
+        ]
+      },
+      "retention": {
+        "object": {
+          "annotated": 3,
+          "retained": 2,
+          "rejected": 1
+        },
+        "hand": {
+          "annotated": 3,
+          "retained": 1,
+          "rejected": 2
+        },
+        "background": {
+          "annotated": 3,
+          "retained": 0,
+          "rejected": 3
+        }
+      },
+      "frame_pass": true
+    },
+    "C": {
+      "session": 10,
+      "object": 41,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s10/o41/C_10_41_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 41258,
+        "sha256": "5003cfbae8bebb8ac8f6c17fab819d8d42dce887e8202bb0bc8625c5ea06dedf"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s10/o41/D_10_41_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 7238,
+        "sha256": "98dc60e511fcefd80cd1bbbb6453b3193418cda4644138aa760706d8c1d92e58"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 228.0,
+      "valid_depth_pixels": 9341,
+      "mask_sha256": "a5b7d5f914bdfe64190ce4d99321c1c367a6f42c725d91ea7102b995d71c669f",
+      "notes": "",
+      "points": {
+        "object": [
+          {
+            "x": 51,
+            "y": 48,
+            "kept": true
+          },
+          {
+            "x": 65,
+            "y": 65,
+            "kept": true
+          },
+          {
+            "x": 50,
+            "y": 79,
+            "kept": true
+          }
+        ],
+        "hand": [
+          {
+            "x": 85,
+            "y": 48,
+            "kept": false
+          },
+          {
+            "x": 102,
+            "y": 77,
+            "kept": false
+          },
+          {
+            "x": 105,
+            "y": 106,
+            "kept": true
+          }
+        ],
+        "background": [
+          {
+            "x": 15,
+            "y": 24,
+            "kept": false
+          },
+          {
+            "x": 116,
+            "y": 32,
+            "kept": false
+          },
+          {
+            "x": 11,
+            "y": 95,
+            "kept": false
+          }
+        ]
+      },
+      "retention": {
+        "object": {
+          "annotated": 3,
+          "retained": 3,
+          "rejected": 0
+        },
+        "hand": {
+          "annotated": 3,
+          "retained": 1,
+          "rejected": 2
+        },
+        "background": {
+          "annotated": 3,
+          "retained": 0,
+          "rejected": 3
+        }
+      },
+      "frame_pass": true
+    },
+    "D": {
+      "session": 3,
+      "object": 21,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s3/o21/C_03_21_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 28409,
+        "sha256": "e56f327045fe7130d99d961c7c2a97401da3c3dfedfdf1c79c3b7dbfc8ddabc3"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s3/o21/D_03_21_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 4091,
+        "sha256": "7a16a880994ba201845b64496f8f24f02a26394ecaf1f28beba456727d24eccd"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 222.0,
+      "valid_depth_pixels": 15360,
+      "mask_sha256": "a29d4843087de1794c80ee08d52c2129ff85c1f5984b9f0fce7e0e382d385e78",
+      "notes": "",
+      "points": {
+        "object": [
+          {
+            "x": 93,
+            "y": 33,
+            "kept": false
+          },
+          {
+            "x": 89,
+            "y": 49,
+            "kept": false
+          },
+          {
+            "x": 84,
+            "y": 61,
+            "kept": true
+          }
+        ],
+        "hand": [
+          {
+            "x": 20,
+            "y": 98,
+            "kept": true
+          },
+          {
+            "x": 49,
+            "y": 86,
+            "kept": true
+          },
+          {
+            "x": 63,
+            "y": 111,
+            "kept": true
+          }
+        ],
+        "background": [
+          {
+            "x": 19,
+            "y": 24,
+            "kept": false
+          },
+          {
+            "x": 60,
+            "y": 52,
+            "kept": false
+          },
+          {
+            "x": 115,
+            "y": 100,
+            "kept": false
+          }
+        ]
+      },
+      "retention": {
+        "object": {
+          "annotated": 3,
+          "retained": 1,
+          "rejected": 2
+        },
+        "hand": {
+          "annotated": 3,
+          "retained": 3,
+          "rejected": 0
+        },
+        "background": {
+          "annotated": 3,
+          "retained": 0,
+          "rejected": 3
+        }
+      },
+      "frame_pass": false
+    },
+    "E": {
+      "session": 10,
+      "object": 21,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s10/o21/C_10_21_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 40594,
+        "sha256": "091aa3e140aae38b4c280c38df8cacdc9b46ec06c584a0ac8148bb8943174f8b"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s10/o21/D_10_21_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 8313,
+        "sha256": "a8baca4fd293c919c5f02bb4cc6eac06aa1ab15ec7588df3d5cb95201d71c7e9"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 223.0,
+      "valid_depth_pixels": 8910,
+      "mask_sha256": "962c05e66ce8cd3f31a461469518a833e2ffa7d2f0666ff68d6fa93b596bd666",
+      "notes": "",
+      "points": {
+        "object": [
+          {
+            "x": 34,
+            "y": 43,
+            "kept": false
+          },
+          {
+            "x": 53,
+            "y": 64,
+            "kept": true
+          },
+          {
+            "x": 75,
+            "y": 82,
+            "kept": true
+          }
+        ],
+        "hand": [
+          {
+            "x": 100,
+            "y": 87,
+            "kept": true
+          },
+          {
+            "x": 104,
+            "y": 103,
+            "kept": true
+          },
+          {
+            "x": 92,
+            "y": 112,
+            "kept": false
+          }
+        ],
+        "background": [
+          {
+            "x": 14,
+            "y": 23,
+            "kept": false
+          },
+          {
+            "x": 97,
+            "y": 22,
+            "kept": false
+          },
+          {
+            "x": 12,
+            "y": 92,
+            "kept": false
+          }
+        ]
+      },
+      "retention": {
+        "object": {
+          "annotated": 3,
+          "retained": 2,
+          "rejected": 1
+        },
+        "hand": {
+          "annotated": 3,
+          "retained": 2,
+          "rejected": 1
+        },
+        "background": {
+          "annotated": 3,
+          "retained": 0,
+          "rejected": 3
+        }
+      },
+      "frame_pass": false
+    },
+    "F": {
+      "session": 7,
+      "object": 21,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s7/o21/C_07_21_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 19913,
+        "sha256": "84fb9a63a84149a2e4da526c42df4e09fdd13635f66ea236258c83a51daff138"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s7/o21/D_07_21_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 5829,
+        "sha256": "ecece32432de4bebe55af88ed3b0c183508eaa6796227c3e287c80999a0f6b7c"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 223.0,
+      "valid_depth_pixels": 15852,
+      "mask_sha256": "9e6d80a0588e42a4bbeb726e6199ebf2ae7dae0b14613588bb35e16c823414bd",
+      "notes": "",
+      "points": {
+        "object": [
+          {
+            "x": 48,
+            "y": 53,
+            "kept": true
+          },
+          {
+            "x": 76,
+            "y": 45,
+            "kept": true
+          },
+          {
+            "x": 94,
+            "y": 55,
+            "kept": false
+          }
+        ],
+        "hand": [
+          {
+            "x": 18,
+            "y": 42,
+            "kept": true
+          },
+          {
+            "x": 12,
+            "y": 73,
+            "kept": true
+          },
+          {
+            "x": 50,
+            "y": 72,
+            "kept": true
+          }
+        ],
+        "background": [
+          {
+            "x": 18,
+            "y": 12,
+            "kept": false
+          },
+          {
+            "x": 112,
+            "y": 19,
+            "kept": false
+          },
+          {
+            "x": 111,
+            "y": 88,
+            "kept": false
+          }
+        ]
+      },
+      "retention": {
+        "object": {
+          "annotated": 3,
+          "retained": 2,
+          "rejected": 1
+        },
+        "hand": {
+          "annotated": 3,
+          "retained": 3,
+          "rejected": 0
+        },
+        "background": {
+          "annotated": 3,
+          "retained": 0,
+          "rejected": 3
+        }
+      },
+      "frame_pass": false
+    }
+  },
+  "retention_totals": {
+    "object": {
+      "annotated": 18,
+      "retained": 13,
+      "rejected": 5
+    },
+    "hand": {
+      "annotated": 18,
+      "retained": 13,
+      "rejected": 5
+    },
+    "background": {
+      "annotated": 18,
+      "retained": 0,
+      "rejected": 18
+    }
+  },
+  "summary": {
+    "matched_frames": 6,
+    "fully_annotated_frames": 6,
+    "passing_frames": 2
+  },
+  "decision": "revise"
+}
