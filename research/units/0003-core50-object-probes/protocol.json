@@ -1,0 +1,9 @@
+{
+  "stage": "confirmatory",
+  "question": "Does the depth-only CORe50 mask retain object interiors while excluding holding hands and unrelated background on six previously uninspected matched frames?",
+  "checks": {
+    "matched_frames": {"op": "==", "value": 6},
+    "fully_annotated_frames": {"op": "==", "value": 6},
+    "passing_frames": {"op": ">=", "value": 5}
+  }
+}

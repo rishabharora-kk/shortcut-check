@@ -2,3 +2,4 @@ data/experiment.json text eol=lf
 data/imagenet9-pilot.csv text eol=lf
 research/units/*/method.md text eol=lf
 research/units/*/result.json text eol=lf
+research/units/*/probes.json text eol=lf
