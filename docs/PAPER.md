@@ -50,6 +50,13 @@ were access checks. The frozen feasibility unit checks six matched frame IDs
 in different sessions. [Frozen readiness method](../research/units/0002-core50-readiness/method.md)
 [Official CORe50 data and manifest](https://vlomonaco.github.io/core50/#download)
 
+The depth-only rule failed the frozen [object-isolation check](../research/units/0003-core50-object-probes/method.md).
+Two of six frames passed, below the threshold of five. The rule retained 13
+of 18 object probes, 13 of 18 hand or arm probes, and zero of 18 unrelated
+background probes. The points came from two objects in three previously
+sampled sessions. Validate a hand-aware mask on new frames before running the
+model-selection comparison. [Recorded result](../research/units/0003-core50-object-probes/result.json)
+
 Advance toward a paper only if the pilot identifies a specific, defensible
 result beyond the published background gap. A positive result needs replication
 with a second capture source or independently selected setting and a second
