@@ -1,0 +1,1153 @@
+{
+  "schema_version": 1,
+  "protocol_commit": "0baf6882a31bac1298e17c25e9f76511aa08fa08",
+  "status": "measured",
+  "probes_commit": "7f1ac929afedb344192c6aa3f05eb825b3e484e5",
+  "probe_manifest_sha256": "f0bbcd65706dccc2f7732a3e6fc97aaa887dd393193d236734c392b709536ffc",
+  "commands": {
+    "prepare": "python research/units/0004-core50-color-filter/run.py --prepare <scratch>",
+    "score": "python research/units/0004-core50-color-filter/run.py --score <scratch>",
+    "self_check": "python research/units/0004-core50-color-filter/run.py --self-check"
+  },
+  "archives": {
+    "rgb": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128.zip",
+      "length_bytes": 5892103007,
+      "zip_entries": 165428,
+      "zip_index_sha256": "2caa0a4701ec920ec6576902e57d28284939f40f0e4bb411bc4d823ab8b3c7fb"
+    },
+    "depth": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128_depth.zip",
+      "length_bytes": 905569808,
+      "zip_entries": 165168,
+      "zip_index_sha256": "0ff3c7381a24b2eb84fd51c86dfb9cd8bc35e885b34e8be224f6b19cd5cb4d00"
+    }
+  },
+  "conventions": {
+    "coordinates": "Zero-based (x, y), sampled as mask[y, x]",
+    "matched_frames": "Matched 128x128 RGB and depth PNGs with at least one alpha-positive depth pixel",
+    "baseline": "Keep alpha-positive grayscale depth pixels at or above their linear 80th percentile",
+    "filtered": "Subtract either fixed raw RGB rejection branch in method.md from the baseline",
+    "mask_sha256": "SHA-256 of row-major uint8 mask with values 0 and 1"
+  },
+  "cases": {
+    "A": {
+      "session": 2,
+      "object": 42,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s2/o42/C_02_42_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 34128,
+        "sha256": "7130dd91cd2661d874e0b7a2beb985170e3d9dd60771c4a6e8797be1026aa824"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s2/o42/D_02_42_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 3924,
+        "sha256": "07bcdfec082b41db347a2dfbbc84a5bdf32954adbb5818dc332e5a2dd8563612"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 231.0,
+      "valid_depth_pixels": 14890,
+      "notes": "",
+      "arms": {
+        "baseline": {
+          "frame_pass": true,
+          "mask_sha256": "087950e4351b5872ebf9861ec0f6ade1c30a7e8236fa4b763295cd1c5e9c1b3f",
+          "points": {
+            "object": [
+              {
+                "x": 27,
+                "y": 40,
+                "kept": true
+              },
+              {
+                "x": 57,
+                "y": 53,
+                "kept": true
+              },
+              {
+                "x": 45,
+                "y": 72,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 85,
+                "y": 47,
+                "kept": false
+              },
+              {
+                "x": 86,
+                "y": 64,
+                "kept": false
+              },
+              {
+                "x": 73,
+                "y": 97,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 116,
+                "y": 24,
+                "kept": false
+              },
+              {
+                "x": 105,
+                "y": 75,
+                "kept": false
+              },
+              {
+                "x": 21,
+                "y": 112,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 3,
+              "rejected": 0
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        },
+        "filtered": {
+          "frame_pass": true,
+          "mask_sha256": "269e1f074663be7d665859ffe1eeca463c32c31e3f29ec9faec3d32d3abd9f0b",
+          "points": {
+            "object": [
+              {
+                "x": 27,
+                "y": 40,
+                "kept": true
+              },
+              {
+                "x": 57,
+                "y": 53,
+                "kept": true
+              },
+              {
+                "x": 45,
+                "y": 72,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 85,
+                "y": 47,
+                "kept": false
+              },
+              {
+                "x": 86,
+                "y": 64,
+                "kept": false
+              },
+              {
+                "x": 73,
+                "y": 97,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 116,
+                "y": 24,
+                "kept": false
+              },
+              {
+                "x": 105,
+                "y": 75,
+                "kept": false
+              },
+              {
+                "x": 21,
+                "y": 112,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 3,
+              "rejected": 0
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        }
+      }
+    },
+    "B": {
+      "session": 4,
+      "object": 42,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s4/o42/C_04_42_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 39687,
+        "sha256": "dbd7ec9a4db3b06e451327228e9908f7c04fe6697ec5a03124a48afe6e6a5c30"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s4/o42/D_04_42_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 8469,
+        "sha256": "2d116112657c666673cf2f81489be47a8ea426e81de661e3f6c16fbf6397e0d6"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 229.0,
+      "valid_depth_pixels": 12077,
+      "notes": "",
+      "arms": {
+        "baseline": {
+          "frame_pass": false,
+          "mask_sha256": "fe6ef09e85d6c3e069485ff92bc31c287fdb0ce1fa1e6850c090b45cc5da5431",
+          "points": {
+            "object": [
+              {
+                "x": 44,
+                "y": 48,
+                "kept": false
+              },
+              {
+                "x": 65,
+                "y": 37,
+                "kept": true
+              },
+              {
+                "x": 61,
+                "y": 75,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 97,
+                "y": 65,
+                "kept": true
+              },
+              {
+                "x": 110,
+                "y": 94,
+                "kept": true
+              },
+              {
+                "x": 71,
+                "y": 106,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 15,
+                "y": 26,
+                "kept": false
+              },
+              {
+                "x": 109,
+                "y": 31,
+                "kept": false
+              },
+              {
+                "x": 22,
+                "y": 107,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 2,
+              "rejected": 1
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 2,
+              "rejected": 1
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        },
+        "filtered": {
+          "frame_pass": true,
+          "mask_sha256": "a12fba92390548827c88a7c5edde63b40291a9791bd7c45828da680ef34da6f3",
+          "points": {
+            "object": [
+              {
+                "x": 44,
+                "y": 48,
+                "kept": false
+              },
+              {
+                "x": 65,
+                "y": 37,
+                "kept": true
+              },
+              {
+                "x": 61,
+                "y": 75,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 97,
+                "y": 65,
+                "kept": false
+              },
+              {
+                "x": 110,
+                "y": 94,
+                "kept": false
+              },
+              {
+                "x": 71,
+                "y": 106,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 15,
+                "y": 26,
+                "kept": false
+              },
+              {
+                "x": 109,
+                "y": 31,
+                "kept": false
+              },
+              {
+                "x": 22,
+                "y": 107,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 2,
+              "rejected": 1
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        }
+      }
+    },
+    "C": {
+      "session": 8,
+      "object": 42,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s8/o42/C_08_42_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 29825,
+        "sha256": "5e78898e1928625a2b9194eaa91daba87693848ae4468eadcc89190ff4974171"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s8/o42/D_08_42_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 3958,
+        "sha256": "3b76d006b395ca48568688dfe768dbd111b51449f7553efba2fd24140295cc4f"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 228.0,
+      "valid_depth_pixels": 13604,
+      "notes": "",
+      "arms": {
+        "baseline": {
+          "frame_pass": false,
+          "mask_sha256": "a9d496ce29ebb94503011c5240b5f01f004e228b64ede59fe1353584254fa38d",
+          "points": {
+            "object": [
+              {
+                "x": 49,
+                "y": 47,
+                "kept": true
+              },
+              {
+                "x": 65,
+                "y": 36,
+                "kept": false
+              },
+              {
+                "x": 77,
+                "y": 59,
+                "kept": false
+              }
+            ],
+            "hand": [
+              {
+                "x": 98,
+                "y": 54,
+                "kept": false
+              },
+              {
+                "x": 114,
+                "y": 83,
+                "kept": true
+              },
+              {
+                "x": 69,
+                "y": 89,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 19,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 111,
+                "y": 24,
+                "kept": false
+              },
+              {
+                "x": 22,
+                "y": 103,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 1,
+              "rejected": 2
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 1,
+              "rejected": 2
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        },
+        "filtered": {
+          "frame_pass": false,
+          "mask_sha256": "d104ca1e5f6b594c4d41cb99abc14934736b7ce91c2c3fefad925dad730ab641",
+          "points": {
+            "object": [
+              {
+                "x": 49,
+                "y": 47,
+                "kept": true
+              },
+              {
+                "x": 65,
+                "y": 36,
+                "kept": false
+              },
+              {
+                "x": 77,
+                "y": 59,
+                "kept": false
+              }
+            ],
+            "hand": [
+              {
+                "x": 98,
+                "y": 54,
+                "kept": false
+              },
+              {
+                "x": 114,
+                "y": 83,
+                "kept": false
+              },
+              {
+                "x": 69,
+                "y": 89,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 19,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 111,
+                "y": 24,
+                "kept": false
+              },
+              {
+                "x": 22,
+                "y": 103,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 1,
+              "rejected": 2
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        }
+      }
+    },
+    "D": {
+      "session": 2,
+      "object": 22,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s2/o22/C_02_22_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 36927,
+        "sha256": "2298bcdf302cf4c4743fe035cd1092df3ef13b057d337007b995ce57ce2941fc"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s2/o22/D_02_22_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 3986,
+        "sha256": "9787876adbdaaa20e9aff5949e39823aad2b8743e10e9fa01fdafc057dbf2cf0"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 216.0,
+      "valid_depth_pixels": 14694,
+      "notes": "",
+      "arms": {
+        "baseline": {
+          "frame_pass": false,
+          "mask_sha256": "c12874f3cab6c62690796ac112e1af26030eaadee24a2e78f6b053a18d48f76e",
+          "points": {
+            "object": [
+              {
+                "x": 76,
+                "y": 34,
+                "kept": true
+              },
+              {
+                "x": 75,
+                "y": 46,
+                "kept": true
+              },
+              {
+                "x": 87,
+                "y": 61,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 66,
+                "y": 87,
+                "kept": true
+              },
+              {
+                "x": 80,
+                "y": 99,
+                "kept": true
+              },
+              {
+                "x": 55,
+                "y": 112,
+                "kept": true
+              }
+            ],
+            "background": [
+              {
+                "x": 24,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 114,
+                "y": 33,
+                "kept": false
+              },
+              {
+                "x": 19,
+                "y": 101,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 3,
+              "rejected": 0
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 3,
+              "rejected": 0
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        },
+        "filtered": {
+          "frame_pass": true,
+          "mask_sha256": "3638354395b329c29c0cfaa8309d1f3c9d2c84cb29782f9472d62aa6deb32bb4",
+          "points": {
+            "object": [
+              {
+                "x": 76,
+                "y": 34,
+                "kept": true
+              },
+              {
+                "x": 75,
+                "y": 46,
+                "kept": true
+              },
+              {
+                "x": 87,
+                "y": 61,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 66,
+                "y": 87,
+                "kept": false
+              },
+              {
+                "x": 80,
+                "y": 99,
+                "kept": true
+              },
+              {
+                "x": 55,
+                "y": 112,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 24,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 114,
+                "y": 33,
+                "kept": false
+              },
+              {
+                "x": 19,
+                "y": 101,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 3,
+              "rejected": 0
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 1,
+              "rejected": 2
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        }
+      }
+    },
+    "E": {
+      "session": 8,
+      "object": 22,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s8/o22/C_08_22_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 30710,
+        "sha256": "96da48c28c83e4346646d8dae2c7726c55621eecfe21171181fcbd8f397cc1f5"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s8/o22/D_08_22_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 3774,
+        "sha256": "6717a9dbe73c73953a05383962e583b206f3f53a09acb820611ff20e28af50bd"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 229.0,
+      "valid_depth_pixels": 13213,
+      "notes": "",
+      "arms": {
+        "baseline": {
+          "frame_pass": false,
+          "mask_sha256": "fddf6b0ba5e193efea97f784c0d1ebb2d600c2b80ec601bb84b04b13c6a4a848",
+          "points": {
+            "object": [
+              {
+                "x": 49,
+                "y": 28,
+                "kept": false
+              },
+              {
+                "x": 59,
+                "y": 45,
+                "kept": false
+              },
+              {
+                "x": 53,
+                "y": 73,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 76,
+                "y": 74,
+                "kept": true
+              },
+              {
+                "x": 94,
+                "y": 100,
+                "kept": true
+              },
+              {
+                "x": 62,
+                "y": 116,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 23,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 100,
+                "y": 26,
+                "kept": false
+              },
+              {
+                "x": 16,
+                "y": 86,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 1,
+              "rejected": 2
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 2,
+              "rejected": 1
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        },
+        "filtered": {
+          "frame_pass": false,
+          "mask_sha256": "999044672bbf7b00be25047163eecc55abba7b21bcce174ee8f1b90c247df07a",
+          "points": {
+            "object": [
+              {
+                "x": 49,
+                "y": 28,
+                "kept": false
+              },
+              {
+                "x": 59,
+                "y": 45,
+                "kept": false
+              },
+              {
+                "x": 53,
+                "y": 73,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 76,
+                "y": 74,
+                "kept": false
+              },
+              {
+                "x": 94,
+                "y": 100,
+                "kept": false
+              },
+              {
+                "x": 62,
+                "y": 116,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 23,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 100,
+                "y": 26,
+                "kept": false
+              },
+              {
+                "x": 16,
+                "y": 86,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 1,
+              "rejected": 2
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        }
+      }
+    },
+    "F": {
+      "session": 4,
+      "object": 22,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s4/o22/C_04_22_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 43373,
+        "sha256": "e80c6eba5a143fa6a3545846ff99695d368f0e0972f0e58edf5f7a0775afbf42"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s4/o22/D_04_22_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 7440,
+        "sha256": "65ee89018ccc29cca7dc2de5e365e4c0a1a0d9168b69650addcddfa166bf921c"
+      },
+      "valid_pair": true,
+      "fully_annotated": true,
+      "threshold": 225.0,
+      "valid_depth_pixels": 8611,
+      "notes": "",
+      "arms": {
+        "baseline": {
+          "frame_pass": true,
+          "mask_sha256": "05d39576831c1c14b578f117fc675bdd91b5155a681dff8871de6afdd4447a88",
+          "points": {
+            "object": [
+              {
+                "x": 41,
+                "y": 44,
+                "kept": true
+              },
+              {
+                "x": 48,
+                "y": 60,
+                "kept": true
+              },
+              {
+                "x": 62,
+                "y": 94,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 85,
+                "y": 73,
+                "kept": false
+              },
+              {
+                "x": 104,
+                "y": 94,
+                "kept": true
+              },
+              {
+                "x": 73,
+                "y": 111,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 15,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 97,
+                "y": 28,
+                "kept": false
+              },
+              {
+                "x": 25,
+                "y": 101,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 3,
+              "rejected": 0
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 1,
+              "rejected": 2
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        },
+        "filtered": {
+          "frame_pass": true,
+          "mask_sha256": "5a117670fe76e721a059776de479f2ba9bcbd41760edc8be417d7dcbfadb1f1e",
+          "points": {
+            "object": [
+              {
+                "x": 41,
+                "y": 44,
+                "kept": true
+              },
+              {
+                "x": 48,
+                "y": 60,
+                "kept": true
+              },
+              {
+                "x": 62,
+                "y": 94,
+                "kept": true
+              }
+            ],
+            "hand": [
+              {
+                "x": 85,
+                "y": 73,
+                "kept": false
+              },
+              {
+                "x": 104,
+                "y": 94,
+                "kept": false
+              },
+              {
+                "x": 73,
+                "y": 111,
+                "kept": false
+              }
+            ],
+            "background": [
+              {
+                "x": 15,
+                "y": 22,
+                "kept": false
+              },
+              {
+                "x": 97,
+                "y": 28,
+                "kept": false
+              },
+              {
+                "x": 25,
+                "y": 101,
+                "kept": false
+              }
+            ]
+          },
+          "retention": {
+            "object": {
+              "annotated": 3,
+              "retained": 3,
+              "rejected": 0
+            },
+            "hand": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            },
+            "background": {
+              "annotated": 3,
+              "retained": 0,
+              "rejected": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "arm_totals": {
+    "baseline": {
+      "passing_frames": 2,
+      "retention": {
+        "object": {
+          "annotated": 18,
+          "retained": 13,
+          "rejected": 5
+        },
+        "hand": {
+          "annotated": 18,
+          "retained": 9,
+          "rejected": 9
+        },
+        "background": {
+          "annotated": 18,
+          "retained": 0,
+          "rejected": 18
+        }
+      }
+    },
+    "filtered": {
+      "passing_frames": 4,
+      "retention": {
+        "object": {
+          "annotated": 18,
+          "retained": 13,
+          "rejected": 5
+        },
+        "hand": {
+          "annotated": 18,
+          "retained": 1,
+          "rejected": 17
+        },
+        "background": {
+          "annotated": 18,
+          "retained": 0,
+          "rejected": 18
+        }
+      }
+    }
+  },
+  "summary": {
+    "matched_frames": 6,
+    "fully_annotated_frames": 6,
+    "filtered_passing_frames": 4,
+    "passing_frame_gain": 2,
+    "object_probes_lost": 0
+  },
+  "decision": "revise"
+}
