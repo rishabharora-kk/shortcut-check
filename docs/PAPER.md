@@ -57,6 +57,14 @@ background probes. The points came from two objects in three previously
 sampled sessions. Validate a hand-aware mask on new frames before running the
 model-selection comparison. [Recorded result](../research/units/0003-core50-object-probes/result.json)
 
+On six frames from new recordings, a fixed RGB filter improved the pass count
+from two to four, below the required five. It reduced retained hand probes
+from nine to one out of 18 and preserved all 13 object probes kept by the
+depth-only mask. Both remaining failures were in session 8, where the depth
+mask kept one of three object probes for each object. The next mask check
+needs to address object coverage before the model-selection comparison.
+[Paired audit](../research/units/0004-core50-color-filter/result.json)
+
 Advance toward a paper only if the pilot identifies a specific, defensible
 result beyond the published background gap. A positive result needs replication
 with a second capture source or independently selected setting and a second

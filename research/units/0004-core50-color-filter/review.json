@@ -1,0 +1,18 @@
+{
+  "protocol_commit": "0baf6882a31bac1298e17c25e9f76511aa08fa08",
+  "builder": "codex-experiment-builder",
+  "reviewer": "codex-community-reviewer",
+  "decision": "revise",
+  "notes": "On 21 December 2026 the reviewer verified both official ZIP indexes and CRC-checked all twelve selected PNG members. Every lowest eligible shared frame ID was 050. The builder verified those shared PNG inputs and scored them after the lead committed the RGB-only probes. The reviewer independently recomputed the depth percentile by linear rank interpolation and the two color rules with scalar arithmetic. All twelve arm mask hashes, 108 probe decisions, class totals and gate metrics matched. The reviewer also checked that all opaque preview panels matched the source RGB rasters and that the probe commit changed only probes.json. The filter retained one of 18 hand or arm probes versus nine for depth alone. Both arms kept the same 13 of 18 object probes. Both remaining failures kept only one of three object probes in session 8. The evidence covers six frames and two objects and supports revising object coverage before the model-selection comparison.",
+  "metrics": {
+    "matched_frames": 6,
+    "fully_annotated_frames": 6,
+    "filtered_passing_frames": 4,
+    "passing_frame_gain": 2,
+    "object_probes_lost": 0
+  },
+  "evidence": {
+    "research/units/0004-core50-color-filter/probes.json": "f0bbcd65706dccc2f7732a3e6fc97aaa887dd393193d236734c392b709536ffc",
+    "research/units/0004-core50-color-filter/result.json": "8913a7b55c448cfc5a16d7e54d7200f5886b46def0717b88fddd3de6a408cb48"
+  }
+}
