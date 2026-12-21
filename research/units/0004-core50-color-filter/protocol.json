@@ -1,0 +1,11 @@
+{
+  "stage": "confirmatory",
+  "question": "Does a fixed RGB hand-color rejection rule improve the paired sparse object-isolation test over a depth-only mask on new CORe50 recordings?",
+  "checks": {
+    "matched_frames": {"op": "==", "value": 6},
+    "fully_annotated_frames": {"op": "==", "value": 6},
+    "filtered_passing_frames": {"op": ">=", "value": 5},
+    "passing_frame_gain": {"op": ">=", "value": 1},
+    "object_probes_lost": {"op": "<=", "value": 1}
+  }
+}
