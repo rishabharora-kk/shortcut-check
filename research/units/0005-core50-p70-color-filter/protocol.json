@@ -1,0 +1,13 @@
+{
+  "stage": "confirmatory",
+  "question": "On six newly selected CORe50 session/object pairs, does lowering the depth percentile from 80 to 70 while keeping the fixed RGB filter frozen improve sparse object isolation?",
+  "checks": {
+    "matched_frames": {"op": "==", "value": 6},
+    "fully_annotated_frames": {"op": "==", "value": 6},
+    "p70_filtered_passing_frames": {"op": ">=", "value": 5},
+    "passing_frame_gain": {"op": ">=", "value": 1},
+    "object_probes_lost": {"op": "<=", "value": 1},
+    "p70_hand_probes_retained": {"op": "<=", "value": 3},
+    "p70_background_probes_retained": {"op": "<=", "value": 3}
+  }
+}
