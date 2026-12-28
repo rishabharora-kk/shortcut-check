@@ -65,6 +65,15 @@ mask kept one of three object probes for each object. The next mask check
 needs to address object coverage before the model-selection comparison.
 [Paired audit](../research/units/0004-core50-color-filter/result.json)
 
+On six new session and object pairs, the p70 depth mask with the frozen RGB
+filter made no change to probe decisions. Both p70 and p80 passed two of six
+frames. After scoring, RGB review found several likely mislabeled object
+points. The structural annotation count does not establish valid labels, so
+these measurements cannot support a reliable p70 effect or object-isolation
+claim. Rework annotation quality before interpreting another mask comparison.
+[Recorded result](../research/units/0005-core50-p70-color-filter/result.json)
+[Independent review](../research/units/0005-core50-p70-color-filter/review.json)
+
 Advance toward a paper only if the pilot identifies a specific, defensible
 result beyond the published background gap. A positive result needs replication
 with a second capture source or independently selected setting and a second

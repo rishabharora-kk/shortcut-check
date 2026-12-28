@@ -15,3 +15,13 @@ Resume unit 0005 with a distinct builder and independent read-only reviewer.
 Required samples are sessions 1, 5, and 9 crossed with objects 24 and 44,
 using the lowest matching frame ID at least 50. Label RGB-only previews, commit
 probes before scoring, then independently recompute both p70+RGB and p80+RGB.
+
+## Resumption
+
+On 28 December 2026 a supported builder completed official range acquisition,
+the RGB-only preview, and the frozen paired p70/p80 measurement. A different
+reviewer independently recomputed all point decisions from the validated PNG
+inputs. Both arms passed two of six frames and the p70 filter did not improve
+a probe decision. Post-score RGB review found several likely mislabeled object
+points, so the structural annotation-completeness count is not semantic
+validation. See result.json and review.json. The unit decision is revise.

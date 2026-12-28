@@ -1,0 +1,20 @@
+{
+  "protocol_commit": "b11c4f20f4194d0feef117ba9c54bfcfc3b215af",
+  "builder": "codex-experiment-builder",
+  "reviewer": "codex-independent-reviewer",
+  "decision": "revise",
+  "notes": "On 28 December 2026 the independent reviewer used a separate JavaScript PNG decoder and scalar percentile/RGB implementation without importing the builder scorer. It validated the byte lengths, 128x128 dimensions and SHA-256 values of all 12 prepared source PNGs against the source manifest. Each selected frame ID is 050, which is the minimum allowed ID and is present on both sides. The archive length and source bytes were checked independently; the ZIP index identities in result.json come from the builder. All 108 point decisions, 12 mask hashes, thresholds, frame flags, per-class totals and seven summary metrics matched exactly. The p70 and p80 masks differ only in panels B and D and their changes affect no frozen probe decision, so the measured pass count is two for each arm. After scoring, the reviewer and lead inspected the RGB previews and found likely annotation mistakes: C object point (81,66) is on a thumb; D object point (72,37) is wall and (62,60) is on a hand/boundary; F object point (84,56) is floor/background and (74,84) is on a hand/boundary. Therefore fully_annotated_frames counts coordinate completion only and must not be read as verified semantic labels. Keep the frozen probe bytes and measurements unchanged, but treat object retention totals as label-contingent and this unit as annotation-quality limited. It supplies no reliable object-isolation or generalization estimate.",
+  "metrics": {
+    "matched_frames": 6,
+    "fully_annotated_frames": 6,
+    "p70_filtered_passing_frames": 2,
+    "passing_frame_gain": 0,
+    "object_probes_lost": 0,
+    "p70_hand_probes_retained": 5,
+    "p70_background_probes_retained": 1
+  },
+  "evidence": {
+    "research/units/0005-core50-p70-color-filter/probes.json": "6e5b6362dfecc38816f17f44b94fb3869f1d026bc2ea603017853e60cbcc0756",
+    "research/units/0005-core50-p70-color-filter/result.json": "d819b02a78355f1980ea078fdb2307741b17df391ba412f175e6bfd870f57e27"
+  }
+}
