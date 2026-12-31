@@ -3,3 +3,4 @@ data/imagenet9-pilot.csv text eol=lf
 research/units/*/method.md text eol=lf
 research/units/*/result.json text eol=lf
 research/units/*/probes.json text eol=lf
+research/units/*/reviewer_labels.json text eol=lf
