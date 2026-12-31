@@ -1,0 +1,14 @@
+{
+  "stage": "confirmatory",
+  "question": "Do two blinded Codex annotation passes agree on the visible class at the same frozen RGB probe coordinates in four untouched CORe50 captures?",
+  "checks": {
+    "matched_frames": {"op": "==", "value": 4},
+    "complete_probe_sets": {"op": "==", "value": 4},
+    "classified_points": {"op": "==", "value": 36},
+    "exact_agreements": {"op": ">=", "value": 33},
+    "object_agreements": {"op": ">=", "value": 11},
+    "hand_agreements": {"op": ">=", "value": 11},
+    "background_agreements": {"op": ">=", "value": 11},
+    "minimum_frame_class_agreements": {"op": ">=", "value": 2}
+  }
+}
