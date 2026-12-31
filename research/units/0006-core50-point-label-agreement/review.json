@@ -1,0 +1,22 @@
+{
+  "protocol_commit": "c16a712ed344c5a7fb3370b721569d473c6ec071",
+  "builder": "codex-experiment-builder",
+  "reviewer": "codex-point-label-reviewer",
+  "decision": "revise",
+  "notes": "On 31 December 2026 the reviewer first classified 36 opaque, exact-coordinate markers from the RGB-only sheet without seeing lead classes, depth or masks. After both annotation files were committed, the reviewer independently recomputed every exact agreement, confusion count, frame/class cell and summary value. All matched the result. The marker-centered 4x4 displayed RGB regions matched the original RGB pixels. Counts were 31/36 exact overall, 11/12 object, 8/12 hand, 12/12 background, and minimum cell 1/3. The lead and reviewer used separate Codex runs, so this is agreement between two model annotation passes rather than human agreement or ground truth. No points were adjudicated or replaced. Five disagreements and zero uncertain/missing labels are preserved. Archive acquisition and source manifest are the builder's evidence; the reviewer independently used the shared verified PNGs and sheet. Revise the annotation instructions or display before another mask-quality comparison.",
+  "metrics": {
+    "matched_frames": 4,
+    "complete_probe_sets": 4,
+    "classified_points": 36,
+    "exact_agreements": 31,
+    "object_agreements": 11,
+    "hand_agreements": 8,
+    "background_agreements": 12,
+    "minimum_frame_class_agreements": 1
+  },
+  "evidence": {
+    "research/units/0006-core50-point-label-agreement/probes.json": "c09662cf82ec8742490f4bc9f1a56fbea30bfa16d474ac981716fc7b6873470f",
+    "research/units/0006-core50-point-label-agreement/reviewer_labels.json": "687b72934434d61b0adb6901e9be53eb2f5473f468f180de2e238f8c51a214e5",
+    "research/units/0006-core50-point-label-agreement/result.json": "c088721b450ce765323a288c9db45d88d4f5cae2a87c6095cc51d3e2c5613512"
+  }
+}

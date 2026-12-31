@@ -74,6 +74,16 @@ claim. Rework annotation quality before interpreting another mask comparison.
 [Recorded result](../research/units/0005-core50-p70-color-filter/result.json)
 [Independent review](../research/units/0005-core50-p70-color-filter/review.json)
 
+A separate RGB-only labeling check on four unused captures did not meet its
+agreement gate. Two Codex annotation passes agreed at the exact same pixel on
+31 of 36 points, below 33. Hand labels agreed on eight of 12 points, and one
+frame/class cell reached only one of three. Keep all labels and disagreements.
+Revise the display or annotation instructions and retest reliability before
+treating sparse probes as mask-quality evidence. Agreement between these two
+model passes does not establish ground truth.
+[Agreement result](../research/units/0006-core50-point-label-agreement/result.json)
+[Independent review](../research/units/0006-core50-point-label-agreement/review.json)
+
 Advance toward a paper only if the pilot identifies a specific, defensible
 result beyond the published background gap. A positive result needs replication
 with a second capture source or independently selected setting and a second
