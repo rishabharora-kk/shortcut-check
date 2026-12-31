@@ -1,0 +1,499 @@
+{
+  "points": [
+    {
+      "id": "P001",
+      "panel": "A",
+      "x": 69,
+      "y": 55,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P002",
+      "panel": "B",
+      "x": 108,
+      "y": 80,
+      "lead": "hand",
+      "reviewer": "object",
+      "agrees": false
+    },
+    {
+      "id": "P003",
+      "panel": "B",
+      "x": 117,
+      "y": 45,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P004",
+      "panel": "A",
+      "x": 88,
+      "y": 55,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P005",
+      "panel": "B",
+      "x": 64,
+      "y": 60,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P006",
+      "panel": "C",
+      "x": 41,
+      "y": 72,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P007",
+      "panel": "B",
+      "x": 116,
+      "y": 12,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P008",
+      "panel": "B",
+      "x": 75,
+      "y": 82,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P009",
+      "panel": "C",
+      "x": 100,
+      "y": 71,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P010",
+      "panel": "A",
+      "x": 119,
+      "y": 108,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P011",
+      "panel": "C",
+      "x": 64,
+      "y": 100,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P012",
+      "panel": "A",
+      "x": 15,
+      "y": 20,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P013",
+      "panel": "C",
+      "x": 92,
+      "y": 47,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P014",
+      "panel": "A",
+      "x": 30,
+      "y": 90,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P015",
+      "panel": "A",
+      "x": 86,
+      "y": 76,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P016",
+      "panel": "B",
+      "x": 18,
+      "y": 20,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P017",
+      "panel": "D",
+      "x": 70,
+      "y": 39,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P018",
+      "panel": "D",
+      "x": 93,
+      "y": 73,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P019",
+      "panel": "D",
+      "x": 76,
+      "y": 57,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P020",
+      "panel": "A",
+      "x": 93,
+      "y": 65,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P021",
+      "panel": "C",
+      "x": 20,
+      "y": 114,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P022",
+      "panel": "D",
+      "x": 45,
+      "y": 88,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P023",
+      "panel": "C",
+      "x": 110,
+      "y": 110,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P024",
+      "panel": "A",
+      "x": 111,
+      "y": 33,
+      "lead": "hand",
+      "reviewer": "background",
+      "agrees": false
+    },
+    {
+      "id": "P025",
+      "panel": "A",
+      "x": 109,
+      "y": 55,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P026",
+      "panel": "B",
+      "x": 18,
+      "y": 102,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P027",
+      "panel": "C",
+      "x": 96,
+      "y": 98,
+      "lead": "object",
+      "reviewer": "object",
+      "agrees": true
+    },
+    {
+      "id": "P028",
+      "panel": "D",
+      "x": 116,
+      "y": 74,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P029",
+      "panel": "C",
+      "x": 20,
+      "y": 20,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P030",
+      "panel": "C",
+      "x": 116,
+      "y": 20,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P031",
+      "panel": "D",
+      "x": 113,
+      "y": 22,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P032",
+      "panel": "B",
+      "x": 91,
+      "y": 112,
+      "lead": "hand",
+      "reviewer": "hand",
+      "agrees": true
+    },
+    {
+      "id": "P033",
+      "panel": "D",
+      "x": 112,
+      "y": 110,
+      "lead": "background",
+      "reviewer": "background",
+      "agrees": true
+    },
+    {
+      "id": "P034",
+      "panel": "B",
+      "x": 88,
+      "y": 45,
+      "lead": "object",
+      "reviewer": "hand",
+      "agrees": false
+    },
+    {
+      "id": "P035",
+      "panel": "D",
+      "x": 20,
+      "y": 47,
+      "lead": "hand",
+      "reviewer": "background",
+      "agrees": false
+    },
+    {
+      "id": "P036",
+      "panel": "D",
+      "x": 21,
+      "y": 107,
+      "lead": "hand",
+      "reviewer": "background",
+      "agrees": false
+    }
+  ],
+  "confusion": {
+    "object": {
+      "object": 11,
+      "hand": 1,
+      "background": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "hand": {
+      "object": 1,
+      "hand": 8,
+      "background": 3,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "background": {
+      "object": 0,
+      "hand": 0,
+      "background": 12,
+      "uncertain": 0,
+      "missing": 0
+    }
+  },
+  "frame_class_agreements": {
+    "A": {
+      "object": 3,
+      "hand": 2,
+      "background": 3
+    },
+    "B": {
+      "object": 2,
+      "hand": 2,
+      "background": 3
+    },
+    "C": {
+      "object": 3,
+      "hand": 3,
+      "background": 3
+    },
+    "D": {
+      "object": 3,
+      "hand": 1,
+      "background": 3
+    }
+  },
+  "summary": {
+    "matched_frames": 4,
+    "complete_probe_sets": 4,
+    "classified_points": 36,
+    "exact_agreements": 31,
+    "object_agreements": 11,
+    "hand_agreements": 8,
+    "background_agreements": 12,
+    "minimum_frame_class_agreements": 1
+  },
+  "schema_version": 1,
+  "protocol_commit": "c16a712ed344c5a7fb3370b721569d473c6ec071",
+  "status": "measured",
+  "probes_commit": "76f15c135bf8cb63457d433be2cb30bf6310c287",
+  "reviewer_labels_commit": "5d90625869a2c7ae6ea72eef33537f7ee212f8a4",
+  "probe_manifest_sha256": "c09662cf82ec8742490f4bc9f1a56fbea30bfa16d474ac981716fc7b6873470f",
+  "reviewer_labels_sha256": "687b72934434d61b0adb6901e9be53eb2f5473f468f180de2e238f8c51a214e5",
+  "archives": {
+    "rgb": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128.zip",
+      "length_bytes": 5892103007,
+      "zip_entries": 165428,
+      "zip_index_sha256": "2caa0a4701ec920ec6576902e57d28284939f40f0e4bb411bc4d823ab8b3c7fb"
+    },
+    "depth": {
+      "url": "http://bias.csr.unibo.it/maltoni/download/core50/core50_128x128_depth.zip",
+      "length_bytes": 905569808,
+      "zip_entries": 165168,
+      "zip_index_sha256": "0ff3c7381a24b2eb84fd51c86dfb9cd8bc35e885b34e8be224f6b19cd5cb4d00"
+    }
+  },
+  "cases": {
+    "A": {
+      "session": 6,
+      "object": 23,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s6/o23/C_06_23_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 44411,
+        "sha256": "d24e570dc3d803d85148035480ecdae0377c0ea4d78438d0728c1fe612309333"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s6/o23/D_06_23_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 3015,
+        "sha256": "910b856888221cf5640bc663167a2fb5bee48d9886734d15513a2b6c2086eb59"
+      }
+    },
+    "B": {
+      "session": 6,
+      "object": 43,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s6/o43/C_06_43_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 44112,
+        "sha256": "6d51ffd9d0191ad23782f4a7eed7fb3a77892f1833ebd3fa381b0b637a63996f"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s6/o43/D_06_43_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 3979,
+        "sha256": "39e5b5c5c0788f011bf628548b44217c14edafa364bc08e719e11251900082df"
+      }
+    },
+    "C": {
+      "session": 11,
+      "object": 23,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s11/o23/C_11_23_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 42865,
+        "sha256": "506d6b21fd04f5331040252390d1ed74400e927dc880764ec4bdb866f301eba3"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s11/o23/D_11_23_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 6087,
+        "sha256": "318568c2d3b92b55f5cb1b71a7edb9992358bcd5d900d72d7bf163b946e7d809"
+      }
+    },
+    "D": {
+      "session": 11,
+      "object": 43,
+      "frame_id": 50,
+      "rgb": {
+        "member": "core50_128x128/s11/o43/C_11_43_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGB",
+        "bytes": 42698,
+        "sha256": "51d5071837d07be5107b2e09ac64c7e6235af8a7020d2ee0dbf0a8721b44b40f"
+      },
+      "depth": {
+        "member": "home/martin/core50_128x128_DepthMap/s11/o43/D_11_43_050.png",
+        "filename_frame_id": "050",
+        "width": 128,
+        "height": 128,
+        "mode": "RGBA",
+        "bytes": 8427,
+        "sha256": "53be10891effe32a4ee92100170e328baa6054e1b99521eec0b70b13f97bef18"
+      }
+    }
+  },
+  "decision": "revise"
+}
